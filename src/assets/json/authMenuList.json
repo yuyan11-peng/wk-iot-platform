@@ -1,0 +1,285 @@
+{
+  "code": 200,
+  "data": [
+    {
+      "path": "/home/index",
+      "name": "home",
+      "component": "/home/index",
+      "meta": {
+        "icon": "House",
+        "title": "首页",
+        "isLink": "",
+        "isHide": false,
+        "isFull": false,
+        "isAffix": true,
+        "isKeepAlive": true
+      }
+    },
+    {
+      "path": "/device/index",
+      "name": "device",
+      "meta": {
+        "icon": "Connection",
+        "title": "设备",
+        "isLink": "",
+        "isHide": false,
+        "isFull": false,
+        "isAffix": true,
+        "isKeepAlive": true
+      },
+      "children": [
+        {
+          "path": "/device/chipManagement",
+          "name": " ",
+          "redirect": "/device/chipManagement/chipManufacturer",
+          "meta": {
+            "icon": "IceDrink",
+            "title": "芯片管理",
+            "isLink": "",
+            "isHide": false,
+            "isFull": false,
+            "isAffix": false,
+            "isKeepAlive": true
+          },
+          "children": [
+            {
+              "path": "/device/chipManagement/chipManufacturer",
+              "name": "chipManufacturer",
+              "component": "/device/chipManagement/chipManufacturer/index",
+              "meta": {
+                "icon": "Grape",
+                "title": "芯片厂商",
+                "isLink": "",
+                "isHide": false,
+                "isFull": false,
+                "isAffix": false,
+                "isKeepAlive": true
+              }
+            },
+            {
+              "path": "/device/chipManagement/chipType",
+              "name": "chipType",
+              "component": "/device/chipManagement/chipType/index",
+              "meta": {
+                "icon": "Cherry",
+                "title": "芯片型号",
+                "isLink": "",
+                "isHide": false,
+                "isFull": false,
+                "isAffix": false,
+                "isKeepAlive": true
+              }
+            },
+            {
+              "path": "/device/chipManagement/unitFunction",
+              "name": "unitFunction",
+              "component": "/device/chipManagement/unitFunction/index",
+              "meta": {
+                "icon": "Orange",
+                "title": "设备功能",
+                "isLink": "",
+                "isHide": false,
+                "isFull": false,
+                "isAffix": false,
+                "isKeepAlive": true
+              }
+            },
+            {
+              "path": "/device/chipManagement/chipType/detail",
+              "name": "detail",
+              "component": "/device/chipManagement/chipType/detail/detail",
+              "meta": {
+                "icon": "GobletSquare",
+                "title": "分配功能",
+                "isLink": "",
+                "isHide": true,
+                "isFull": false,
+                "isAffix": false,
+                "isKeepAlive": true
+              }
+            }
+          ]
+        },
+        {
+          "path": "/device/unitManagement",
+          "name": "unitManagement",
+          "redirect": "/device/unitManagement/unitVersion",
+          "meta": {
+            "icon": "Burger",
+            "title": "设备管理",
+            "isLink": "",
+            "isHide": false,
+            "isFull": false,
+            "isAffix": false,
+            "isKeepAlive": true
+          },
+          "children": [
+            {
+              "path": "/device/unitManagement/unitVersion",
+              "name": "unitVersion",
+              "component": "/device/unitManagement/unitVersion/index",
+              "meta": {
+                "icon": "Apple",
+                "title": "设备版本",
+                "isLink": "",
+                "isHide": false,
+                "isFull": false,
+                "isAffix": false,
+                "isKeepAlive": true
+              }
+            }
+          ]
+        },
+        {
+          "path": "/device/dialManagement",
+          "name": "dialManagement",
+          "redirect": "/device/dialManagement/builtInDial",
+          "meta": {
+            "icon": "Watch",
+            "title": "表盘管理",
+            "isLink": "",
+            "isHide": false,
+            "isFull": false,
+            "isAffix": false,
+            "isKeepAlive": true
+          },
+          "children": [
+            {
+              "path": "/device/dialManagement/builtInDial",
+              "name": "builtInDial",
+              "component": "/device/dialManagement/builtInDial/index",
+              "meta": {
+                "icon": "Fries",
+                "title": "内置表盘",
+                "isLink": "",
+                "isHide": false,
+                "isFull": false,
+                "isAffix": false,
+                "isKeepAlive": true
+              }
+            }
+          ]
+        },
+        {
+          "path": "/device/styleManagement",
+          "name": "styleManagement",
+          "redirect": "/device/styleManagement/pageStyle",
+          "meta": {
+            "icon": "HotWater",
+            "title": "样式管理",
+            "isLink": "",
+            "isHide": false,
+            "isFull": false,
+            "isAffix": false,
+            "isKeepAlive": true
+          },
+          "children": [
+            {
+              "path": "/device/styleManagement/pageStyle",
+              "name": "pageStyle",
+              "component": "/device/styleManagement/pageStyle/index",
+              "meta": {
+                "icon": "Dessert",
+                "title": "页面样式",
+                "isLink": "",
+                "isHide": false,
+                "isFull": false,
+                "isAffix": false,
+                "isKeepAlive": true
+              }
+            },
+            {
+              "path": "/device/styleManagement/typeStyle",
+              "name": "typeStyle",
+              "component": "/device/styleManagement/typeStyle/index",
+              "meta": {
+                "icon": "IceDrink",
+                "title": "风格样式",
+                "isLink": "",
+                "isHide": false,
+                "isFull": false,
+                "isAffix": false,
+                "isKeepAlive": true
+              }
+            }
+          ]
+        },
+        {
+          "path": "/device/IdImgManagement",
+          "name": "IdImgManagement",
+          "redirect": "/device/IdImgManagement/IdImgDesign",
+          "meta": {
+            "icon": "DishDot",
+            "title": "ID图管理",
+            "isLink": "",
+            "isHide": false,
+            "isFull": false,
+            "isAffix": false,
+            "isKeepAlive": true
+          },
+          "children": [
+            {
+              "path": "/device/IdImgManagement/IdImgDesign",
+              "name": "IdImgDesign",
+              "component": "/device/IdImgManagement/IdImgDesign/index",
+              "meta": {
+                "icon": "IceTea",
+                "title": "ID设计图",
+                "isLink": "",
+                "isHide": false,
+                "isFull": false,
+                "isAffix": false,
+                "isKeepAlive": true
+              }
+            }
+          ]
+        },
+        {
+          "path": "/device/systemManagement",
+          "name": "systemManagement",
+          "redirect": "/device/systemManagement/dataDictionary",
+          "meta": {
+            "icon": "Setting",
+            "title": "系统管理",
+            "isLink": "",
+            "isHide": false,
+            "isFull": false,
+            "isAffix": false,
+            "isKeepAlive": true
+          },
+          "children": [
+            {
+              "path": "/device/systemManagement/dataDictionary",
+              "name": "dataDictionary",
+              "component": "/device/systemManagement/dataDictionary/index",
+              "meta": {
+                "icon": "Sugar",
+                "title": "数据字典",
+                "isLink": "",
+                "isHide": false,
+                "isFull": false,
+                "isAffix": false,
+                "isKeepAlive": true
+              }
+            },
+            {
+              "path": "/device/systemManagement/dictionaryEntry",
+              "name": "dictionaryEntry",
+              "component": "/device/systemManagement/dictionaryEntry/index",
+              "meta": {
+                "icon": "MilkTea",
+                "title": "字典条目",
+                "isLink": "",
+                "isHide": false,
+                "isFull": false,
+                "isAffix": false,
+                "isKeepAlive": true
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "msg": "成功"
+}
